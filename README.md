@@ -14,11 +14,11 @@ To display an organized, functional and accessible two-page website with consist
 * `index.html`-- My personal website main page with a working link to my `about.html` page. Will include a brief introduction with my name, major and minor. Will also have a statement of empowerment.
 * `about.html` -- My personal website second page will include a formal introduction of myself, educational goals and career interests, and my hobbies. 
 * `style.css` -- A shared stylesheet for both pages
-* `final-project-scope.md` -- Project Scope Statement giving in-depth details about my two-page personal website.
+* `scope.md` -- Project Scope Statement giving in-depth details about my two-page personal website.
 
 ## Project Documentation
 
-* [Desired Results](final-project-scope.md)
+* [Project Documentation](docs/)
 
 ## Live Website
 
