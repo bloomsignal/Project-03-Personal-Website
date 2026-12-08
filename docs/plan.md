@@ -34,7 +34,7 @@
 * retrospective: 1.5 hours 
 * Final project Revision: 2.5 hours 
 * GitHub: 2 hours
-Total Estimated Project Time: 25 hours
+* Total Estimated Project Time: 25 hours
 
 
 
