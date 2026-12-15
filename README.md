@@ -15,6 +15,9 @@ To display an organized, functional and accessible two-page website with consist
 * `about.html` -- My personal website second page will include a formal introduction of myself, educational goals and career interests, and my hobbies. 
 * `style.css` -- A shared stylesheet for both pages
 * `scope.md` -- Project Scope Statement giving in-depth details about my two-page personal website.
+* `plan.md` file containing the project plan using TAME risk analysis and a Work Breakdown Structure.
+* `retrospective.md` file reflecting what went well, what went wrong, and what I'll do differently on the final project.
+* `scope.md` file that details a revised project scope statement from peer feedback.
 
 ## Project Documentation
 
