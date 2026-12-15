@@ -1,3 +1,5 @@
+# Project Scope
+
 ## Project Purpose
 
 To formally introduce myself, discuss my educational goals and career interests, and share my hobbies outside of school.
